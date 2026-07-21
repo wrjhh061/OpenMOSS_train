@@ -1,0 +1,27 @@
+# Python / Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Virtual environments and editors
+.venv/
+venv/
+.idea/
+.vscode/
+
+# Compiled CUDA / C++ artifacts and model checkpoints
+build/
+*.so
+*.o
+*.pt
+*.pth
+*.ckpt
+
+# Large optional pretrained embeddings
+**/glove.6B.*.txt
+*.zip
+
+# OS files
+.DS_Store
+Thumbs.db
